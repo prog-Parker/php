@@ -1,0 +1,77 @@
+/* Global Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f2f2f2;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #004aad;
+  color: white;
+  padding: 25px 10px;
+  text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  margin: 0 5px;
+  background: #0066cc;
+  border-radius: 4px;
+  display: inline-block;
+  font-size: 15px;
+}
+
+nav a:hover {
+  background: #005bb5;
+}
+
+/* Main Section */
+section {
+  background: white;
+  width: 90%;
+  max-width: 800px;
+  margin: 25px auto;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #004aad;
+  color: white;
+  margin-top: 30px;
+}
+
+/* Gallery Grid for Gallery Page */
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery-container div {
+  background: #ddd;
+  height: 120px;
+  border-radius: 5px;
+}
+
+/* Team Page Cards */
+.team-member {
+  background: #e8e8e8;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
